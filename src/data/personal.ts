@@ -54,11 +54,10 @@ export const personalData = {
   },
 
   socials: {
-    // Add your GitHub profile URL below when ready (e.g. "https://github.com/your-username")
     github: {
       label: 'GitHub',
-      url: '',
-      handle: 'Configure in src/data/personal.ts',
+      url: 'https://github.com/Faisal3007',
+      handle: '@Faisal3007',
     } satisfies SocialLinkConfig,
     linkedin: {
       label: 'LinkedIn',
