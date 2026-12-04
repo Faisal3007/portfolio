@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" class="dark" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faisal Phansopkar — AI/ML Engineer &amp; Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Faisal Phansopkar, AI/ML Engineer &amp; Software Developer building intelligent digital experiences with Python, Machine Learning, Generative AI, and full-stack web technologies."
+    />
+    <meta
+      name="keywords"
+      content="Faisal Phansopkar, AI/ML Engineer, Software Developer, Machine Learning, Generative AI, Python, React, FastAPI, Portfolio"
+    />
+    <meta name="author" content="Faisal Phansopkar" />
+    <meta name="theme-color" content="#07090f" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Faisal Phansopkar — AI/ML Engineer &amp; Software Developer" />
+    <meta
+      property="og:description"
+      content="Building Intelligent Digital Experiences. Explore AI/ML and full-stack projects by Faisal Phansopkar."
+    />
+    <meta property="og:image" content="/assets/photo.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Faisal Phansopkar — AI/ML Engineer &amp; Software Developer" />
+    <meta
+      name="twitter:description"
+      content="Building Intelligent Digital Experiences. Explore AI/ML and full-stack projects by Faisal Phansopkar."
+    />
+    <meta name="twitter:image" content="/assets/photo.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before React hydrates -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('fp-theme');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#07090f' : '#f8fafc');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
